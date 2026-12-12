@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OGitlabX
+Comment=GitLab self-managed / Omnibus configuration security auditor
+Exec=OGitlabX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OWeb;
+Keywords=OGitlabX;owlsec;security;gitlab;omnibus;gitlab.rb;nginx;ldap;saml;oidc;registry;runner;hardening;
+StartupNotify=true
